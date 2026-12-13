@@ -1,33 +1,27 @@
-# Contributing to Exploring-Tech
+# Contributing to LocalGit Studio
 
-Thank you for your interest in contributing to **Exploring-Tech**! This repository serves both as the home of **LocalGit Studio** and as a structured hub for open-source projects and technical explorations.
+Thank you for your interest in contributing. This repository contains LocalGit Studio and a structured collection of standalone projects.
 
-## Ways to Contribute
+## Ways to contribute
 
-1. **Improve existing projects** (e.g., `LocalGit Studio` at the repository root)
-2. **Add a new open-source project** under [`projects/<project-name>/`](./projects/README.md)
-3. **Report bugs or suggest features** using the issue templates in `.github/ISSUE_TEMPLATE/`
+1. Improve LocalGit Studio at the repository root.
+2. Add or improve a standalone project under [`projects/<project-name>/`](./projects/README.md).
+3. Report bugs or suggest features using the templates in `.github/ISSUE_TEMPLATE/`.
 
-## Adding a New Open-Source Project
+## Adding a project
 
-1. Create a directory under `projects/<project-name>/` (use lowercase `kebab-case`).
-2. Include at minimum:
-   - `README.md` (purpose, prerequisites, setup, and usage)
-   - `.gitignore` and `.env.example` (if configuration is required)
-   - `src/` and `tests/`
-3. Register the project in:
-   - [`projects/README.md`](./projects/README.md)
-   - The **Open-Source Projects & Explorations** table in the root [`README.md`](./README.md)
+1. Create a lowercase `kebab-case` directory under `projects/`.
+2. Include a `README.md` with purpose, prerequisites, setup, and usage. Add a `.gitignore`, tests, and a documented `.env.example` when needed. Never commit real `.env` files, credentials, keys, or tokens.
+3. Add the project to [`projects/README.md`](./projects/README.md) and the project table in the root [`README.md`](./README.md).
+4. Include license notices for the project and its dependencies.
 
-## Pull Request Workflow
+## Pull request workflow
 
-1. Fork the repository and create a feature branch (`feat/<short-name>` or `fix/<short-name>`).
-2. Keep changes focused and well-documented.
-3. Run relevant tests and linters before opening a PR.
-4. Never commit secrets, credentials, `.env` files, or private data.
-5. Complete the Pull Request template checklist.
+1. Create a focused branch such as `feat/<short-name>` or `fix/<short-name>`.
+2. Keep changes documented and run relevant tests and linters.
+3. Complete the Pull Request template checklist.
 
-## Community & Security
+## Community and security
 
-- Please follow the [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md).
+- Follow the [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md).
 - To report a security vulnerability, follow [`SECURITY.md`](./SECURITY.md) instead of opening a public issue.
