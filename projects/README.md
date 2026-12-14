@@ -1,32 +1,33 @@
-# Open-Source Projects & Tech Explorations
+# Open-Source Projects & Technical Explorations
 
-This directory houses open-source projects, experiments, and technical explorations maintained by **Jeet Tiwari** (`@JeetTiwari2107`).
+This directory contains standalone projects and experiments maintained by **Jeet Tiwari** (`@JeetTiwari2107`).
 
-## Project Index
+## Project index
 
 | Project | Location | Focus | Status |
 | :--- | :--- | :--- | :--- |
-| **LocalGit Studio** | [`/`](../) | Local-first Git workspace alongside VS Code with optional S3 backup | Active |
+| **LocalGit Studio** | [`/`](../) | Local-first Git workspace alongside VS Code, with optional S3 backups | Active |
 | **Vaanix** | [`Vaanix/`](Vaanix/README.md) | Voice-first daily-entry demo for community workers in India | Active |
-| *Upcoming Projects* | [`./<project-name>/`](./) | New open-source tools, AI/data experiments, and utilities | Planned |
+| *Upcoming projects* | [`./<project-name>/`](./) | Open-source tools, AI/data experiments, and utilities | Planned |
 
-## Standard Project Structure
+## Project structure
 
-When adding a new open-source project under `projects/<project-name>/`, follow this layout:
+For each new project under `projects/<project-name>/`, include documentation and clear setup instructions. Keep project-specific dependencies, tests, and environment examples in that project folder. Never commit real `.env` files, API keys, or tokens.
 
 ```text
 projects/<project-name>/
-├── README.md          # Overview, setup, usage, and architecture
-├── LICENSE            # Open-source license (if different from root)
-├── .gitignore         # Ignore build artifacts, dependencies, and secrets
-├── .env.example       # Documented environment variables (never commit .env)
-├── src/               # Source code
-└── tests/             # Unit and integration tests
+├── README.md
+├── LICENSE            # Only when the project uses a different license
+├── .gitignore
+├── .env.example
+├── src/
+└── tests/
 ```
 
-## Checklist Before Adding a New Project
+## Before adding a project
 
-- [ ] Include a clear `README.md` with setup and usage instructions
-- [ ] Ensure no API keys, tokens, or `.env` files are committed
-- [ ] Add tests or verification steps
-- [ ] Update the **Project Index** table in this file and in the root [`README.md`](../README.md)
+- [ ] Document setup, usage, and architecture in `README.md`.
+- [ ] Check that no secrets or real `.env` files are included.
+- [ ] Add tests or practical verification steps.
+- [ ] Update this project index and the root [`README.md`](../README.md).
+- [ ] Keep third-party license notices with the project that uses them.
