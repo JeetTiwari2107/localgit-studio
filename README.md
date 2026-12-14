@@ -64,12 +64,12 @@ npm audit --prefix frontend
 - `scripts/` — local development launcher.
 - `docs/architecture.md` — runtime and data-flow overview.
 - `docs/tutorial.md` — setup and usage guide.
-- `projects/Vaanix/` — a separate voice-first fieldwork demo with its own run instructions and MIT license. Start it from that folder; it does not change LocalGit Studio's runtime.
+- [Vaanix](https://github.com/JeetTiwari2107/Vaanix) — a separate voice-first fieldwork demo with its own run instructions and MIT license.
 - `projects/README.md` — index of standalone projects in this repository.
 - `.github/workflows/` — CI, CodeQL, and secret scanning.
 
 ## License
 
-LocalGit Studio is licensed under the MIT License; see [LICENSE](LICENSE). The separate `projects/Vaanix/` directory also includes its own MIT license. Third-party dependencies keep their own licenses.
+LocalGit Studio is licensed under the MIT License; see [LICENSE](LICENSE). Vaanix has its own MIT license in its [separate repository](https://github.com/JeetTiwari2107/Vaanix). Third-party dependencies keep their own licenses.
 
 The static project page is available at [jeettiwari2107.github.io/localgit-studio](https://jeettiwari2107.github.io/localgit-studio/).
