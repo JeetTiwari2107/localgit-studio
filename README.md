@@ -71,3 +71,5 @@ npm audit --prefix frontend
 ## License
 
 Repo Workbench is licensed under the MIT License; see [LICENSE](LICENSE). Vaanix has its own MIT license in its [separate repository](https://github.com/JeetTiwari2107/Vaanix). Third-party dependencies keep their own licenses.
+
+The static project page is available at [jeettiwari2107.github.io/localgit-studio](https://jeettiwari2107.github.io/localgit-studio/).
